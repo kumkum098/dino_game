@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dino Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Dino Game 🦖</h1>
+
+  <div class="game">
+    <img id="dino" class="dino" src="dino.jpg" alt="Dino">
+    <img id="obstacle" class="obstacle" src="rock.jpg" alt="Obstacle">
+    <div class="ground"></div>
+  </div>
+
+  <div id="score">Score: 0</div>
+
+  <div id="gameOver" style="display: none;">
+    <img src="dino_dance.gif" alt="Dino dance">
+    <p>Game Over! Final Score: <span id="finalScore"></span></p>
+    <button onclick="restartGame()">Play Again</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
